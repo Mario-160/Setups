@@ -1,12 +1,12 @@
 Main unit:
-    CPU: AMD Ryzen 5 3600 /w SMX Taifu Cooler
-    Ram: 2x8GB Corsair CMK16GX4M2D3200C16 + 2x8GB Patriot Memory (PDP Systems) 3000 C16 Series (DDR4@3000MT/s)
-    Mobo: GIGABYTE A520M DS3H V2
+    CPU: AMD Ryzen 5 3600
+    Ram: 2x4GB Kingston KHX2133C14D4/4G + 2x8GB CMK16GX4M2D3200C16 (24GB DDR4@2133MT/s)
+    Mobo: Gigabyte A520M DS3H V2
     GPU: NVIDIA GeForce RTX 4060 8GB
-    OS: Win 11 24H2 using Tiny11 /w AtlasOS
-    Boot Drive: Lexar SSD NM620 256GB (NVMe 8.0 GT/s)
-    Data Drive 1: GOODRAM CX400 512GB (SATA 6Gb/s)
-    Data Drive 2: WD Blue WD10EZEX 1TB (SATA 6Gb/s)
+    OS: Windows 11 Pro 25H2
+    Boot Drive: WDC PC SN730 SDBPNTY-512G-1027 512GB (NVMe)
+    Data Drive 1: SSDPR-CX400-512-G2 512GB (SATA)
+    Data Drive 2: WDC WD20EARX-00PASB0 2TB (SATA)
 Peripherals:
     Main Monitor: AOC Q27G42XE 2560X1440 180Hz
     Second Monitor: HP L2045w 1680x1050 60Hz (Vertical)

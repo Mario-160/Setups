@@ -1,14 +1,15 @@
-CPU: Intel Core i5-3570@3.40Ghz
-Ram: 2x8GB Fujitsu F3-2400C11-8GXM + 8GB Random Ass stick(24GB@1333MT/s DDR3)
-Mobo: MEDION B75MA-P45
-GPU: NVIDIA GeForce GTX 1070Ti 8GB
-OS: Ubuntu 26.04 LTS
-Boot Drive: A-Data SU800 256GB (SATA 6Gb/s)
-Data Drive 1 (/data): Hitachi HTS547575A9E384 750GB (SATA 3Gb/s)
-Data Drive 2 (/lanshare): Samsung ST500LT012-9WS142 320GB (SATA 3Gb/s)
-Data Raid 1(raid_0) (/media):
-    Drive 1: Western Digital WD5000BPVT-08HXZT1 500GB (SATA 3Gb/s)
-    Drive 2: Western Digital WD-WX41A5300509 1000GB (SATA 3Gb/s)
-    Drive 3: Seagate ST500LT012-9WS142 500GB (SATA 3Gb/s)
-Monitor: Samsung Odyssey F24G35TFWUX 1080p 144Hz (60hz mode)
+CPU: AMD Ryzen 3 4100
+Ram: 38GB (visible in system)
+Mobo: ASRock B550M Pro4
+GPU: NVIDIA GeForce GTX 1070 Ti 8GB
+OS: Ubuntu 26.04.1 LTS
+Boot Drive: WDC PC SN730 SDBQNTY-256G-1001 256GB (NVMe)
+Data Drive 1 (/home/mario/dane1): ST320LM001 HN-M3 320GB (SATA)
+Data Drive 2 (/home/mario/dane2): Hitachi HTS54757 750GB (SATA)
+Data Drive 3 (/home/mario/media2): WDC WD10JPVT-24A 1TB (SATA)
+Data Drive 4 (/home/mario/media3): WDC WD10EZEX-08W 1TB (SATA)
+Data Drive 5 (/home/mario/osurdr): ADATA SU800 256GB (SATA)
+Data Drive 6 (/home/mario/media1): HGST HTS541010A9 1TB (SATA)
+Media Drive 1
+Monitor: UMC SHARP 768p (Tv)
 Dummy Monitor Adapter: BBC 1080p @120Hz 
