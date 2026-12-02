@@ -1,4 +1,4 @@
-Hosted on OVH@PL
+Hosted on OVH@PL (Proxmox VM)
 CPU: QEMU Virtual version 2.5+
 Ram: 1x10GB QEMU (10GB)
 OS: Ubuntu 26.04.1 LTS
