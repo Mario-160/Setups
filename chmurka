@@ -1,0 +1,5 @@
+Hosted on OVH@PL
+CPU: QEMU Virtual version 2.5+
+Ram: 1x10GB QEMU (10GB)
+OS: Ubuntu 26.04.1 LTS
+Boot Drive: QEMU HARDDISK 550GB
