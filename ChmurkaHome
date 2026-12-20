@@ -1,14 +1,14 @@
 CPU: AMD Ryzen 3 4100
-Ram: 38GB (visible in system)
+Ram: 2x4GB Kingston KHX2133C14D4/4G + 2x8GB CMK16GX4M2D3200C16 (24GB DDR4@2667MT/s)
 Mobo: ASRock B550M Pro4
 GPU: NVIDIA GeForce GTX 1070 Ti 8GB
-OS: Ubuntu 26.04.1 LTS
+OS: Ubuntu 26.10
 Boot Drive: WDC PC SN730 SDBQNTY-256G-1001 256GB (NVMe)
 Data Drive 1 (/home/mario/dane1): ST320LM001 HN-M3 320GB (SATA)
-Data Drive 2 (/home/mario/dane2): Hitachi HTS54757 750GB (SATA)
-Data Drive 3 (/home/mario/media2): WDC WD10JPVT-24A 1TB (SATA)
+Data Drive 2 (/home/mario/dane2): WDC WD5000LUCT-6 500GB (SATA)
+Data Drive 3 (/home/mario/media2): TOSHIBA MQ04ABF1 1TB (SATA)
 Data Drive 4 (/home/mario/media3): WDC WD10EZEX-08W 1TB (SATA)
-Data Drive 5 (/home/mario/osurdr): ADATA SU800 256GB (SATA)
+Data Drive 5 (/home/mario/fast): ADATA SU800 256GB (SATA)
 Data Drive 6 (/home/mario/media1): HGST HTS541010A9 1TB (SATA)
 Media Drive 1
 Monitor: UMC SHARP 768p (Tv)
